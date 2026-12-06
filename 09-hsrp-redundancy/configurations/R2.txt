@@ -1,0 +1,25 @@
+enable
+configure terminal
+hostname R2
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 192.168.1.2 255.255.255.0
+ no shutdown
+ exit
+interface Serial0/0/0
+ ip address 10.10.2.2 255.255.255.0
+ no shutdown
+ exit
+router eigrp 1
+ no auto-summary
+ network 192.168.1.0 0.0.0.255
+ network 10.10.2.0 0.0.0.255
+ exit
+interface GigabitEthernet0/0
+ standby 1 ip 192.168.1.3
+ standby 1 priority 100
+ standby 1 preempt
+ standby 1 track Serial0/0/0 10
+ exit
+end
+write memory
