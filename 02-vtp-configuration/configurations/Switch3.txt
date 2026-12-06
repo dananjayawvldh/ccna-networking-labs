@@ -1,0 +1,13 @@
+enable
+show vtp status
+configure terminal
+hostname Switch3
+vtp domain nibm
+vtp version 2
+vtp mode client
+interface FastEthernet0/24
+ switchport mode trunk
+ no shutdown
+ exit
+end
+write memory
