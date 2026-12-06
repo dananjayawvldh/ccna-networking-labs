@@ -1,0 +1,35 @@
+enable
+configure terminal
+hostname Router1
+no ip domain-lookup
+ipv6 unicast-routing
+ipv6 dhcp pool IT
+ address prefix 2001:db8:cab:1::/64
+ dns-server 2001:db8:cab::8888
+ domain-name nibm.lk
+ exit
+ipv6 dhcp pool USER
+ address prefix 2001:db8:cab:2::/64
+ dns-server 2001:db8:cab::8888
+ exit
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ipv6 address 2001:db8:cab:1::1/64
+ ipv6 address FE80::1 link-local
+ ipv6 nd managed-config-flag
+ ipv6 nd prefix 2001:db8:cab:1::/64 no-autoconfig
+ ipv6 dhcp server IT
+ exit
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ipv6 address 2001:db8:cab:2::1/64
+ ipv6 address FE80::2 link-local
+ ipv6 nd managed-config-flag
+ ipv6 nd prefix 2001:db8:cab:2::/64 no-autoconfig
+ ipv6 dhcp server USER
+ exit
+interface GigabitEthernet0/0
+ no shutdown
+ exit
+end
+write memory
