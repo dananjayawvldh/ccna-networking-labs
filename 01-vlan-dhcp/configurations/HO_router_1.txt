@@ -1,0 +1,44 @@
+enable
+configure terminal
+hostname HO_router_1
+no ip domain-lookup
+interface GigabitEthernet0/0.10
+ description ## VLAN 10 - IT ##
+ encapsulation dot1Q 10
+ ip address 192.168.1.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.20
+ description ## VLAN 20 - Sales ##
+ encapsulation dot1Q 20
+ ip address 192.168.2.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.30
+ description ## VLAN 30 - Accounts ##
+ encapsulation dot1Q 30
+ ip address 192.168.3.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0
+ description ## Uplink to Switch_1 ##
+ no shutdown
+ exit
+service dhcp
+ip dhcp excluded-address 192.168.1.254
+ip dhcp excluded-address 192.168.2.254
+ip dhcp excluded-address 192.168.3.254
+ip dhcp pool IT
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.254
+ dns-server 8.8.8.8
+ exit
+ip dhcp pool SALES
+ network 192.168.2.0 255.255.255.0
+ default-router 192.168.2.254
+ dns-server 8.8.8.8
+ exit
+ip dhcp pool ACCOUNTS
+ network 192.168.3.0 255.255.255.0
+ default-router 192.168.3.254
+ dns-server 8.8.8.8
+ exit
+end
+write memory

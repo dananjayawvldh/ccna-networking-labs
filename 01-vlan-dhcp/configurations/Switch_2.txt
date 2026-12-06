@@ -1,0 +1,39 @@
+enable
+configure terminal
+hostname Switch_2
+no ip domain-lookup
+vlan 10
+ name IT
+ exit
+vlan 20
+ name Sales
+ exit
+vlan 30
+ name Accounts
+ exit
+interface FastEthernet0/1
+ description IT Department
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+ exit
+interface FastEthernet0/2
+ description Sales Department
+ switchport mode access
+ switchport access vlan 20
+ no shutdown
+ exit
+interface FastEthernet0/3
+ description Accounts Department
+ switchport mode access
+ switchport access vlan 30
+ no shutdown
+ exit
+interface GigabitEthernet0/1
+ description Uplink to Switch_1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+ exit
+end
+write memory
