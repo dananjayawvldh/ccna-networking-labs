@@ -1,0 +1,26 @@
+enable
+configure terminal
+hostname R2
+no ip domain-lookup
+interface GigabitEthernet0/0.30
+ encapsulation dot1Q 30
+ ip address 192.168.30.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.40
+ encapsulation dot1Q 40
+ ip address 192.168.40.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0
+ no shutdown
+ exit
+interface Serial0/0/0
+ ip address 10.10.10.2 255.255.255.0
+ no shutdown
+ exit
+router eigrp 1
+ network 192.168.30.0 0.0.0.255
+ network 10.10.10.0 0.0.0.255
+ no auto-summary
+ exit
+end
+write memory

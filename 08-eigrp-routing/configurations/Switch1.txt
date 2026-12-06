@@ -1,0 +1,27 @@
+enable
+configure terminal
+hostname Switch1
+no ip domain-lookup
+vlan 30
+ name VLAN30
+ exit
+vlan 40
+ name VLAN40
+ exit
+interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 30
+ no shutdown
+ exit
+interface FastEthernet0/2
+ switchport mode access
+ switchport access vlan 40
+ no shutdown
+ exit
+interface GigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40
+ no shutdown
+ exit
+end
+write memory
