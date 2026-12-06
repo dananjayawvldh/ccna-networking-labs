@@ -1,0 +1,18 @@
+enable
+configure terminal
+hostname Router0
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 192.168.10.254 255.255.255.0
+ no shutdown
+ exit
+service dhcp
+ip dhcp excluded-address 192.168.10.1 192.168.10.15
+ip dhcp excluded-address 192.168.10.254
+ip dhcp pool nibm10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.254
+ dns-server 192.168.10.8
+ exit
+end
+write memory
