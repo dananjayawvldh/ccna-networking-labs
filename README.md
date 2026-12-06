@@ -2,6 +2,8 @@
 
 # CCNA | Network Engineering Labs
 
+![CCNA Network Engineering Labs — Dananjaya Wickramarachchi](assets/repository-banner.svg)
+
 **Design. Configure. Verify. Secure.**
 
 ![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white)
@@ -75,7 +77,7 @@ Cisco Packet Tracer · Cisco IOS · Linux · Git · GitHub · Markdown
 
 ## Publication and validation status
 
-**Initial release — repository index only.**
+**Initial release — repository index and banner.**
 
 The source lab collection contains documentation and topology assets for all 16 entries. These assets are not yet published in this repository. Simulator execution and verification results will be distinguished from documented configurations and expected outcomes. No Packet Tracer project files are currently confirmed available for publication.
 
