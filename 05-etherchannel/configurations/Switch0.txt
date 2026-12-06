@@ -1,0 +1,20 @@
+enable
+configure terminal
+hostname Switch0
+interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 1
+ spanning-tree portfast
+ no shutdown
+ exit
+interface range GigabitEthernet0/1 - 2
+ switchport mode trunk
+ channel-group 1 mode desirable
+ no shutdown
+ exit
+interface Port-channel1
+ switchport mode trunk
+ exit
+port-channel load-balance dst-mac
+end
+write memory
