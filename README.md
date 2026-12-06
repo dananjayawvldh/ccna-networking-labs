@@ -1,2 +1,103 @@
-# ccna-networking-labs
-A professional collection of practical CCNA networking labs covering routing, switching, network security, IPv4, IPv6, redundancy and wireless infrastructure using Cisco Packet Tracer.
+<div align="center">
+
+# CCNA | Network Engineering Labs
+
+**Design. Configure. Verify. Secure.**
+
+![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Network_Engineering-222222?style=flat-square)
+![Collection](https://img.shields.io/badge/Lab_Index-16-555555?style=flat-square)
+![Status](https://img.shields.io/badge/Publication-In_Progress-777777?style=flat-square)
+
+[Personal Portfolio](https://dananjaya-cyberportfolio.live/) · [GitHub Profile](https://github.com/dananjayawvldh)
+
+</div>
+
+---
+
+## Overview
+
+A structured collection of Cisco networking laboratory projects from my academic studies and independent technical learning in Network Security & Ethical Hacking.
+
+The collection covers network segmentation, routing and switching, IPv4 and IPv6 services, resilient infrastructure, device security and enterprise wireless authentication using Cisco Packet Tracer.
+
+## Laboratory index
+
+This index identifies the 16 planned documentation entries. Individual lab folders, topology images and configuration documents will be added in subsequent publication stages.
+
+| Project | Laboratory | Difficulty |
+|:---|:---|:---|
+| NET-001 | VLAN & Inter-VLAN Routing | Beginner |
+| NET-002 | VLAN Trunking Protocol (VTP) | Beginner |
+| NET-003 | Basic Spanning Tree Protocol | Beginner |
+| NET-004 | Multilayer STP & Redundancy | Intermediate |
+| NET-005 | EtherChannel & Link Aggregation | Intermediate |
+| NET-006 | DHCP Server Configuration | Beginner |
+| NET-007 | Static & Default Routing | Beginner |
+| NET-008 | EIGRP Dynamic Routing | Intermediate |
+| NET-009 | HSRP Gateway Redundancy | Intermediate |
+| NET-010 | IPv6 VLANs & DHCPv6 | Intermediate |
+| NET-011 | Network Security & Device Hardening | Advanced |
+| NET-012 | Multilayer SVI & Inter-VLAN Routing | Intermediate |
+| NET-013 | Management VLAN & Remote Administration | Intermediate |
+| NET-014 | Wireless LAN Access Point | Beginner |
+| NET-015 | Wireless Router & NAT | Intermediate |
+| NET-016 | WPA2-Enterprise & RADIUS | Advanced |
+
+Difficulty labels describe the relative complexity of this collection, not official certification levels.
+
+## Technical domains
+
+| Domain | Topics |
+|:---|:---|
+| Switching | VLANs, 802.1Q trunks, VTP, STP, EtherChannel |
+| Routing | Static and default routes, EIGRP, multilayer switching |
+| Network services | DHCP, DHCPv6, IPv4, IPv6, NAT |
+| Resilience | STP redundancy, link aggregation, HSRP |
+| Network security | Device hardening, management access, wireless authentication |
+| Wireless infrastructure | Access points, wireless routers, WPA2-Enterprise, RADIUS |
+
+## Documentation standard
+
+Each laboratory will include the following where available:
+
+- Technical overview and objectives
+- Original network topology and addressing plan
+- Device configurations and implementation procedures
+- Verification commands and expected outcomes
+- Actual verification evidence, when available
+- Configuration documentation and supporting files
+- Security considerations and troubleshooting notes
+
+## Tools and technologies
+
+Cisco Packet Tracer · Cisco IOS · Linux · Git · GitHub · Markdown
+
+## Publication and validation status
+
+**Initial release — repository index only.**
+
+The source lab collection contains documentation and topology assets for all 16 entries. These assets are not yet published in this repository. Simulator execution and verification results will be distinguished from documented configurations and expected outcomes. No Packet Tracer project files are currently confirmed available for publication.
+
+## Educational use and security
+
+These laboratories are intended for isolated, authorized educational environments. Simulation credentials must never be reused in production. Legacy protocols such as Telnet are documented for learning purposes; secure alternatives such as SSH should be preferred in real deployments.
+
+Supporting material will be reviewed for sensitive information and redistribution rights before publication.
+
+## Author
+
+**Dananjaya Wickramarachchi**  
+Network Security & Ethical Hacking Undergraduate
+
+Network Engineering · Cybersecurity · Linux · Security Operations
+
+[Portfolio](https://dananjaya-cyberportfolio.live/) · [GitHub](https://github.com/dananjayawvldh)
+
+---
+
+<div align="center">
+
+*Building practical expertise, one laboratory at a time.*
+
+</div>
