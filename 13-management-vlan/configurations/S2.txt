@@ -1,0 +1,34 @@
+! Replace placeholders with disposable lab-only credentials.
+enable
+configure terminal
+hostname S2
+no ip domain-lookup
+vlan 10
+ name Users
+ exit
+vlan 50
+ name MGMT
+ exit
+interface Vlan50
+ ip address 192.168.50.3 255.255.255.0
+ no shutdown
+ exit
+ip default-gateway 192.168.50.1
+enable secret <LAB_ENABLE_SECRET>
+line vty 0 15
+ password <LAB_TELNET_PASSWORD>
+ login
+ transport input telnet
+ exit
+interface GigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,50
+ no shutdown
+ exit
+interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+ exit
+end
+write memory

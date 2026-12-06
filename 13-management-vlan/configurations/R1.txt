@@ -1,0 +1,32 @@
+! Replace placeholders with disposable lab-only credentials.
+enable
+configure terminal
+hostname R1
+no ip domain-lookup
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.50
+ encapsulation dot1Q 50
+ ip address 192.168.50.1 255.255.255.0
+ exit
+interface GigabitEthernet0/0
+ no shutdown
+ exit
+service dhcp
+ip dhcp excluded-address 192.168.10.1 192.168.10.10
+ip dhcp excluded-address 192.168.10.254
+ip dhcp pool nibm10
+ network 192.168.10.0 255.255.255.0
+ default-router 192.168.10.254
+ dns-server 8.8.8.8
+ exit
+enable secret <LAB_ENABLE_SECRET>
+line vty 0 15
+ password <LAB_TELNET_PASSWORD>
+ login
+ transport input telnet
+ exit
+end
+write memory
