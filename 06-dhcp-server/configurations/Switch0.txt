@@ -1,0 +1,30 @@
+enable
+configure terminal
+hostname Switch0
+vlan 10
+ name IT
+ exit
+vlan 20
+ name Sales
+ exit
+vlan 30
+ name Accounts
+ exit
+interface range FastEthernet0/1 - 2
+ switchport mode access
+ switchport access vlan 10
+ exit
+interface range FastEthernet0/3 - 4
+ switchport mode access
+ switchport access vlan 20
+ exit
+interface range FastEthernet0/5 - 7
+ switchport mode access
+ switchport access vlan 30
+ exit
+interface range GigabitEthernet0/1 - 2
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+ exit
+end
+write memory

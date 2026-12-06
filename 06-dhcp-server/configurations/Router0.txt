@@ -1,0 +1,35 @@
+enable
+configure terminal
+hostname Router0
+interface GigabitEthernet0/0
+ no shutdown
+ exit
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.1.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.2.254 255.255.255.0
+ exit
+interface GigabitEthernet0/0.30
+ encapsulation dot1Q 30
+ ip address 192.168.3.254 255.255.255.0
+ exit
+service dhcp
+ip dhcp excluded-address 192.168.1.1 192.168.1.10
+ip dhcp excluded-address 192.168.2.1 192.168.2.10
+ip dhcp excluded-address 192.168.1.254
+ip dhcp excluded-address 192.168.2.254
+ip dhcp pool nibm10
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.254
+ dns-server 192.168.1.8
+ exit
+ip dhcp pool nibm20
+ network 192.168.2.0 255.255.255.0
+ default-router 192.168.2.254
+ dns-server 192.168.1.8
+ exit
+end
+write memory
