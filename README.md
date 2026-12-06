@@ -8,7 +8,7 @@
 
 ![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Network_Engineering-222222?style=flat-square)
-![Collection](https://img.shields.io/badge/Labs_Published-8%2F16-555555?style=flat-square)
+![Collection](https://img.shields.io/badge/Labs_Published-12%2F16-555555?style=flat-square)
 ![Status](https://img.shields.io/badge/Publication-In_Progress-777777?style=flat-square)
 
 [Personal Portfolio](https://dananjaya-cyberportfolio.live/) · [GitHub Profile](https://github.com/dananjayawvldh)
@@ -25,7 +25,7 @@ The collection covers network segmentation, routing and switching, IPv4 and IPv6
 
 ## Laboratory index
 
-Eight of 16 laboratory entries are published. Linked titles open the published documentation; remaining entries are planned.
+Twelve of 16 laboratory entries are published. Linked titles open the published documentation; remaining entries are planned.
 
 | Project | Laboratory | Difficulty |
 |:---|:---|:---|
@@ -37,10 +37,10 @@ Eight of 16 laboratory entries are published. Linked titles open the published d
 | NET-006 | [DHCP Server Configuration](06-dhcp-server/README.md) | Beginner |
 | NET-007 | [Static & Default Routing](07-static-default-routing/README.md) | Beginner |
 | NET-008 | [EIGRP Dynamic Routing](08-eigrp-routing/README.md) | Intermediate |
-| NET-009 | HSRP Gateway Redundancy | Intermediate |
-| NET-010 | IPv6 VLANs & DHCPv6 | Intermediate |
-| NET-011 | Network Security & Device Hardening | Advanced |
-| NET-012 | Multilayer SVI & Inter-VLAN Routing | Intermediate |
+| NET-009 | [HSRP Gateway Redundancy](09-hsrp-redundancy/README.md) | Intermediate |
+| NET-010 | [IPv6 VLANs & DHCPv6](10-ipv6-dhcpv6/README.md) | Intermediate |
+| NET-011 | [Network Security & Device Hardening](11-network-security/README.md) | Advanced |
+| NET-012 | [Multilayer SVI & Inter-VLAN Routing](12-multilayer-svi/README.md) | Intermediate |
 | NET-013 | Management VLAN & Remote Administration | Intermediate |
 | NET-014 | Wireless LAN Access Point | Beginner |
 | NET-015 | Wireless Router & NAT | Intermediate |
@@ -77,9 +77,9 @@ Cisco Packet Tracer · Cisco IOS · Linux · Git · GitHub · Markdown
 
 ## Publication and validation status
 
-**Phase 04 — first eight laboratory entries published.**
+**Phase 05 — first twelve laboratory entries published.**
 
-The source lab collection contains documentation and topology assets for all 16 entries. The first eight entries include topology images, configuration PDFs and individual device configuration files. The remaining eight entries are pending publication. Simulator execution and verification results will be distinguished from documented configurations and expected outcomes. No Packet Tracer project files are currently confirmed available for publication.
+The source lab collection contains documentation and topology assets for all 16 entries. The first twelve entries include topology images, configuration PDFs and individual device configuration files. The remaining four entries are pending publication. Simulator execution and verification results will be distinguished from documented configurations and expected outcomes. No Packet Tracer project files are currently confirmed available for publication.
 
 ## Educational use and security
 
