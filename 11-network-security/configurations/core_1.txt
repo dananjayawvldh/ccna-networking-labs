@@ -1,0 +1,39 @@
+! Replace every placeholder with a unique simulation-only secret before use.
+enable
+configure terminal
+hostname core_1
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+ exit
+line console 0
+ password <LAB_CONSOLE_PASSWORD>
+ login
+ exit
+enable secret <LAB_ENABLE_SECRET>
+username nibm secret <LAB_USER_SECRET>
+username dne privilege 15 secret <LAB_PRIVILEGED_SECRET>
+service password-encryption
+ip domain-name mydomain.com
+crypto key generate rsa
+! Enter 2048 at the prompt if supported.
+ip ssh version 2
+line vty 0 15
+ login local
+ transport input ssh
+ exit
+login block-for 120 attempts 3 within 60
+logging on
+logging 192.168.10.100
+logging trap debugging
+login on-failure log
+login on-success log
+service timestamps log datetime msec
+ntp server 192.168.10.100
+banner login #
+WARNING! RESTRICTED ACCESS
+Authorized users only. Activity may be logged.
+#
+end
+write memory
