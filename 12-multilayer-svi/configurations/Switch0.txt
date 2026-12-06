@@ -1,0 +1,35 @@
+enable
+configure terminal
+hostname Switch0
+no ip domain-lookup
+vlan 100
+ name RD
+ exit
+vlan 101
+ name IT
+ exit
+vlan 102
+ name Sales
+ exit
+interface FastEthernet0/1
+ switchport mode access
+ switchport access vlan 100
+ no shutdown
+ exit
+interface FastEthernet0/2
+ switchport mode access
+ switchport access vlan 101
+ no shutdown
+ exit
+interface FastEthernet0/3
+ switchport mode access
+ switchport access vlan 102
+ no shutdown
+ exit
+interface GigabitEthernet0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 100,101,102
+ no shutdown
+ exit
+end
+write memory

@@ -1,0 +1,13 @@
+enable
+configure terminal
+hostname Router0
+no ip domain-lookup
+interface GigabitEthernet0/0
+ ip address 10.10.10.2 255.255.255.0
+ no shutdown
+ exit
+ip route 192.168.100.0 255.255.255.0 10.10.10.1
+ip route 192.168.101.0 255.255.255.0 10.10.10.1
+ip route 192.168.102.0 255.255.255.0 10.10.10.1
+end
+write memory
