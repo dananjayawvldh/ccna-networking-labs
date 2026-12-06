@@ -1,0 +1,16 @@
+enable
+configure terminal
+hostname Switch3
+no ip domain-lookup
+interface range FastEthernet0/1 - 2
+ switchport mode access
+ switchport access vlan 1
+ no shutdown
+ exit
+interface FastEthernet0/24
+ switchport mode access
+ switchport access vlan 1
+ no shutdown
+ exit
+end
+write memory
